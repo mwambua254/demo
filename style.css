@@ -1,0 +1,30 @@
+#profile{
+    border: 0px solid black;
+    width: 60%;
+    margin: auto;
+    padding:2%;
+    background-color: white;
+}
+#intro{
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 2%;
+}
+#name{
+    font-family: sans-serif;
+}
+#info {
+    font-family: sans-serif;
+}
+button{
+    background-color: orange;
+    color: white;
+    padding: 1%;
+    border: none;
+    border-radius: 6%;
+}
+body{
+background-color: rgb(223, 218, 218);
+}
+
